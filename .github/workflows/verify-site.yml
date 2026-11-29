@@ -74,7 +74,7 @@ jobs:
           fi
           for attempt in $(seq 1 30); do
             if curl -fsSL --max-time 10 https://deadpoolctr.github.io/Model-a-/ -o "$RUNNER_TEMP/live.html" && cmp -s index.html "$RUNNER_TEMP/live.html"; then
-              curl -fsS -o /dev/null https://deadpoolctr.github.io/Model-a-/photos/owner-cognac.jpg
+              curl -fsS -o /dev/null https://deadpoolctr.github.io/Model-a-/photos/original-4234.webp
               exit 0
             fi
             sleep 6
